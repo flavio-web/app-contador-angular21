@@ -1,0 +1,18 @@
+<div class="card my-3">
+  <div class="card-header">
+    {{ title() }}
+  </div>
+  <div class="card-body">
+    <h3 class="card-title">Contador: {{ counter() }}</h3>
+    <hr>
+
+    <div class="d-flex justify-content-evenly flex-row">
+      <button type="button" class="btn btn-primary" (click)="incrementar()">+1</button>
+      <button type="button" class="btn btn-primary" (click)="decrementar()">-1</button>
+      <button type="button" class="btn btn-warning" (click)="reset()">Reset</button>
+    </div>
+  </div>
+</div>
+
+
+
